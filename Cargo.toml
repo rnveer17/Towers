@@ -1,0 +1,22 @@
+[package]
+name = "towers"
+version = "0.1.0"
+edition = "2018"
+default-run = "towers"
+description = """Towers solution with BTreeSet and Fenwick tree."""
+authors = [ "Ranveer Kaur Maan Gulzar Singh <ranveermaan1702@gmail.com>" ]
+
+[dependencies]
+
+[dev-dependencies]
+assert_cmd = "2.2.0"
+
+[build-dependencies]
+reqwest = { version = "0.11", features = ["blocking", "cookies"] }
+scraper = "0.13"
+zip = "0.6"
+dotenvy = "0.15"
+
+[[bin]]
+name = "bench"
+path = "src/bin/bench.rs"
