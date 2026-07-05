@@ -39,7 +39,7 @@ cargo run --release --bin bench
 
 **Results (n=200000):**
 
-| n | Multiset (ms) | Multiset (ms) | Diff (ms) |
+| n | Multiset (ms) | Fenwick (ms) | Diff (ms) |
 |---|------------|--------------|-----------|
 | 200000 | 75.09 | 219.97 | -144.87 |
 | 200000 | 76.99 | 43.06 | 33.93 |
